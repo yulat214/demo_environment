@@ -7,12 +7,10 @@ services:
     container_name: tools_demoenv
     ipc: host
     ports:
-      - "3000:3000"
-      - "8000:8000"
-      - "9090:9090"
-      - "9091:9091"
+      - "127.0.0.1:3000:3000"
     environment:
       - DISPLAY=${DISPLAY}
+      - ONESTAGE_EXPOSE=true
     volumes:
       - /tmp/.X11-unix:/tmp/.X11-unix
     command: terminator
